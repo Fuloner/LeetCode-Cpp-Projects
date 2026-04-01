@@ -65,6 +65,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LeetCode1009", "LeetCode100
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LeetCode5", "LeetCode5\LeetCode5.vcxproj", "{58D361F7-8C7A-45D2-B86A-38660F0B2A17}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LeetCode136", "LeetCode136\LeetCode136.vcxproj", "{41D69CB1-FB54-440A-AD2C-903F118D1EB4}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -321,6 +323,14 @@ Global
 		{58D361F7-8C7A-45D2-B86A-38660F0B2A17}.Release|x64.Build.0 = Release|x64
 		{58D361F7-8C7A-45D2-B86A-38660F0B2A17}.Release|x86.ActiveCfg = Release|Win32
 		{58D361F7-8C7A-45D2-B86A-38660F0B2A17}.Release|x86.Build.0 = Release|Win32
+		{41D69CB1-FB54-440A-AD2C-903F118D1EB4}.Debug|x64.ActiveCfg = Debug|x64
+		{41D69CB1-FB54-440A-AD2C-903F118D1EB4}.Debug|x64.Build.0 = Debug|x64
+		{41D69CB1-FB54-440A-AD2C-903F118D1EB4}.Debug|x86.ActiveCfg = Debug|Win32
+		{41D69CB1-FB54-440A-AD2C-903F118D1EB4}.Debug|x86.Build.0 = Debug|Win32
+		{41D69CB1-FB54-440A-AD2C-903F118D1EB4}.Release|x64.ActiveCfg = Release|x64
+		{41D69CB1-FB54-440A-AD2C-903F118D1EB4}.Release|x64.Build.0 = Release|x64
+		{41D69CB1-FB54-440A-AD2C-903F118D1EB4}.Release|x86.ActiveCfg = Release|Win32
+		{41D69CB1-FB54-440A-AD2C-903F118D1EB4}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
